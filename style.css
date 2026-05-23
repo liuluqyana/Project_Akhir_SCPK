@@ -1,0 +1,145 @@
+/* Background utama */
+.stApp {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #e0e0e0;
+}
+
+/* Header tab */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 6px;
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 8px 20px;
+    color: #aecde8;
+    font-weight: 600;
+}
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(90deg, #1a6fa3, #1db8a4) !important;
+    color: white !important;
+}
+
+/* Card metric - label & nilai lebih jelas */
+div[data-testid="metric-container"] {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 16px;
+    backdrop-filter: blur(6px);
+}
+div[data-testid="stMetricValue"] > div {
+    color: #FFFFFF !important;
+    font-size: 1.8rem !important;
+    font-weight: 700;
+}
+div[data-testid="stMetricLabel"] > div {
+    color: #d0e4f5 !important;
+    font-size: 1rem !important;
+    font-weight: 500;
+}
+
+/* Judul halaman */
+.hero-title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #56ccf2, #2f80ed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 4px;
+}
+.hero-subtitle {
+    text-align: center;
+    color: #9ecfea;
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+/* Card peringkat 1 */
+.priority-card {
+    background: linear-gradient(135deg, #1a3a5c, #0f6b5e);
+    border: 2px solid #1db8a4;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 24px rgba(29,184,164,0.3);
+}
+.priority-card h2 {
+    color: #1db8a4;
+    font-size: 1.5rem;
+    margin: 0 0 8px 0;
+}
+.priority-card p {
+    color: #cce8e4;
+    margin: 2px 0;
+}
+
+/* Tabel dataframe - latar lebih gelap dan kontras */
+.stDataFrame {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.stDataFrame table {
+    background-color: rgba(0, 0, 0, 0.4) !important;
+}
+.stDataFrame th {
+    background-color: #1e3a4d !important;
+    color: white !important;
+    font-weight: 700;
+}
+.stDataFrame td {
+    color: #f0f0f0 !important;
+    background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Tombol */
+.stButton > button {
+    background: linear-gradient(90deg, #1a6fa3, #1db8a4);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    width: 100%;
+    transition: opacity 0.2s;
+}
+.stButton > button:hover { opacity: 0.85; }
+
+/* Slider & input label - kontras diperkuat */
+label {
+    color: #eef4ff !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.stSlider label {
+    color: #ffffff !important;
+}
+/* Caption dalam slider */
+.stCaption {
+    color: #c0d4f0 !important;
+}
+
+/* Divider */
+hr { border-color: rgba(255,255,255,0.1); }
+
+/* Profil card */
+.member-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 14px;
+}
+.member-card h3 { color: #56ccf2; margin: 0 0 6px 0; }
+.member-card p  { color: #cce8e4; margin: 2px 0; font-size: 0.9rem; }
+
+/* Info/warning box lebih menarik */
+.stAlert {
+    background-color: rgba(0,0,0,0.5) !important;
+    border-left: 5px solid #1db8a4 !important;
+}
